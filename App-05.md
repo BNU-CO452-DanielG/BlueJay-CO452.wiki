@@ -59,6 +59,26 @@ UML: Class Diagram
 ## Testing
 Black Box Testing (10 marks)
 The student must complete the following black box tests. The actual product and id can be changed
+| Test No  |  Proposed Test |  Data Entered  | Expected Result  |  Actual Result |  Comments |
+|---|---|---|---|---|---|
+| 01  |  Add Product |   |   |   |   |
+|  02 |  Add Product |   |   |   |   |
+|  03 |  Add Product |   |   |   |   |
+|  04 |  Add Product |   |   |   |   |
+| 05  |  Add Product  |   |   |   |   |
+| 06  |  Add Product (duplicate ID) |   |   |   |   |
+|  07 |  Add Product (Blank name) |   |   |   |   |
+| 08  |  Remove Prdouct |   |   |   |   |
+| 09  |  Remove Product (invalid ID) |   |   |   |   |
+|  10 | Print all Products  |   |   |   |   |
+|  11 | Deliver Product  |   |   |   |   |
+|  12 | Deliver Product(-ve amount)  |   |   |   |   |
+| 13  | Sell Product  |   |   |   |   |
+|  14 | Sell Product(>stock)  |   |   |   |   |
+|  15 | Sell Product(>stock)  |   |   |   |   |
+|  16 |  Sell Product(-ve quantity) |   |   |   |   |
+| 17  | Search Product  |   |   |   |   |
+|  18 | Low stock  |   |   |   |   |
 
 ## Evaluation (10 Marks)
 Stock manager provide access to the Stock ArrayList
