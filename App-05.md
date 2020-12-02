@@ -1,7 +1,7 @@
-#App05: Product Stock Application (with console based UI)
+# App05: Product Stock Application (with console based UI)
 Students need to take a copy of this wiki page for their documentation, See Wiki Documentation which has a link to a video demonstration
 
-##Description
+## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench. It is based on the Stock Manager which contained a list of products that were being stocked and sold.
 
 This application uses the StockManager and Product classes from App04 and adds a user interface class StockApp and a Program class which can be used to run the application without having to create any objects first.
@@ -10,7 +10,7 @@ The InputReader class is there to assist simple user input in the terminal windo
 
 Class Diagram
 
-##Requirements
+## Requirements
 Feature Stage 1 - User Output
 The application should be a standard Java Application with a Program class and a main() method which can be used without creating a Program object. The main() method in the Program class should create a StockApp which can print out a simple heading with the name of the application and the author name (you). It should look something like what is shown below
 
@@ -41,7 +41,7 @@ UML: Use Case Diagram
 UML: Class Diagram (10 marks)
 I have investigated the different Java IDEs (Integrated Development Environments) as some of them support UML, and in particular JDeveloper by Oracle can be used to easily create a full class diagram (see below). JDeveloper also can create use case, sequence and activity diagrams. It is also free.
 
-##Best Java IDEs for 2020
+## Best Java IDEs for 2020
 
 BlueJ Extensions
 Please watch this short video (10 mins) on how to extend BlueJ so that it can produce a more detailed Class diagram, however it is difficult to product and has no ability to show the relationships between the classes. The multi-project workspace extension, is in my view worth installing and I use it all the time. Similarly adding getter/setters automatically is worth using.
@@ -56,9 +56,9 @@ The student must replace this UML diagram with their own class diagram!
 
 UML: Class Diagram
 
-##Testing
+## Testing
 Black Box Testing (10 marks)
 The student must complete the following black box tests. The actual product and id can be changed
 
-##Evaluation (10 Marks)
+## Evaluation (10 Marks)
 Stock manager provide access to the Stock ArrayList
