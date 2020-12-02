@@ -1,0 +1,64 @@
+#App05: Product Stock Application (with console based UI)
+Students need to take a copy of this wiki page for their documentation, See Wiki Documentation which has a link to a video demonstration
+
+##Description
+This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench. It is based on the Stock Manager which contained a list of products that were being stocked and sold.
+
+This application uses the StockManager and Product classes from App04 and adds a user interface class StockApp and a Program class which can be used to run the application without having to create any objects first.
+
+The InputReader class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
+
+Class Diagram
+
+##Requirements
+Feature Stage 1 - User Output
+The application should be a standard Java Application with a Program class and a main() method which can be used without creating a Program object. The main() method in the Program class should create a StockApp which can print out a simple heading with the name of the application and the author name (you). It should look something like what is shown below
+
+Program Heading
+Most methods accesses by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the use that cover most of the simple mistakes a user could make. Marks will be deducted for unclear or incomplete messages to the user.
+
+Features Stage 2 - User Menu
+The first feature that is required by the user is to be offered a menu of choices. The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
+
+Add a new Product to stock list
+Print all the products in stock
+Quit the application
+Features Stage 3 - Additional Features
+Once the basic menu is working then extend the menu to offer the following additional features. You may want to use the StockDemo class to add more products to the stock to make testing easier.
+
+Remove a product from stock list
+Deliver a quantity of product
+Sell a quantity of product
+Print all the products in stock
+Search and print a list of products based on part of the product name
+Low Stock print a list of products whose stock levels are low
+Re-Stock Re-stock all the low stock items up to a set minimum level
+Quit the application
+Program Design
+UML: Use Case Diagram
+UML: Use Case Diagram
+
+UML: Class Diagram (10 marks)
+I have investigated the different Java IDEs (Integrated Development Environments) as some of them support UML, and in particular JDeveloper by Oracle can be used to easily create a full class diagram (see below). JDeveloper also can create use case, sequence and activity diagrams. It is also free.
+
+##Best Java IDEs for 2020
+
+BlueJ Extensions
+Please watch this short video (10 mins) on how to extend BlueJ so that it can produce a more detailed Class diagram, however it is difficult to product and has no ability to show the relationships between the classes. The multi-project workspace extension, is in my view worth installing and I use it all the time. Similarly adding getter/setters automatically is worth using.
+Installing BlueJ Extensions Video
+
+Visual Paradigm
+Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code. Only the Standard Edition and above can create a class diagram from java code. So you can use that by downloading and installing the 1 month free trial edition.
+
+Please watch this video How to Create Class and Use Case Diagrams using Visual Paradigm
+
+The student must replace this UML diagram with their own class diagram!
+
+UML: Class Diagram
+
+##Testing
+Black Box Testing (10 marks)
+The student must complete the following black box tests. The actual product and id can be changed
+
+##Evaluation (10 Marks)
+Stock manager provide access to the Stock ArrayList
