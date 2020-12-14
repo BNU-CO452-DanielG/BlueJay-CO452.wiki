@@ -61,24 +61,23 @@ Black Box Testing (10 marks)
 The student must complete the following black box tests. The actual product and id can be changed
 | Test No  |  Proposed Test |  Data Entered  | Expected Result  |  Actual Result |  Comments |
 |---|---|---|---|---|---|
-| 01  |  Add Product |   |   |   |   |
-|  02 |  Add Product |   |   |   |   |
-|  03 |  Add Product |   |   |   |   |
-|  04 |  Add Product |   |   |   |   |
-| 05  |  Add Product  |   |   |   |   |
-| 06  |  Add Product (duplicate ID) |   |   |   |   |
-|  07 |  Add Product (Blank name) |   |   |   |   |
-| 08  |  Remove Prdouct |   |   |   |   |
-| 09  |  Remove Product (invalid ID) |   |   |   |   |
+| 01  |  Add Product |  ID: 111 Name: "NBA Jam" | Product added.  | Product added to list.  | All working correctly.  |
+|  02 |  Add Product |  ID: 112 Name: Skyrim |  Product added. | Product added to list.  | All working correctly.  |
+|  03 |  Add Product |  ID: 113 Name: Tony Hawk|  Product added. | Product added to list.  | All working correctly.  |
+|  04 |  Add Product |  ID: 114 Name: Fast And Furious|  Product added. | Product added to list.  | All working correctly.  |
+| 05  |  Add Product  | ID: 115 Name: Naurto The Game|  Product added. | Product added to list.  | All working correctly.  |
+| 06  |  Add Product (duplicate ID) | ID: 109  | Rejection due to existing.  |  Error message. | All working correctly.  |
+|  07 |  Add Product (Blank name) | ID: 116 Name: None | Rejection, no name.  | Error message.  | All working correctly.  |
+| 08  |  Remove Prdouct | ID: 114  | Remove product from list.  | Removed from list.  | All working correctly.  |
+| 09  |  Remove Product (invalid ID) |  ID: 200 | Rejection, ID doesn't exist.  | Error message.  |  All working correctly. |
 |  10 | Print all Products  |   |   |   |   |
 |  11 | Deliver Product  |   |   |   |   |
 |  12 | Deliver Product(-ve amount)  |   |   |   |   |
 | 13  | Sell Product  |   |   |   |   |
 |  14 | Sell Product(>stock)  |   |   |   |   |
-|  15 | Sell Product(>stock)  |   |   |   |   |
-|  16 |  Sell Product(-ve quantity) |   |   |   |   |
-| 17  | Search Product  |   |   |   |   |
-|  18 | Low stock  |   |   |   |   |
+|  15 |  Sell Product(-ve quantity) |   |   |   |   |
+| 16  | Search Product  |   |   |   |   |
+|  17 | Low stock  |   |   |   |   |
 
 ## Evaluation (10 Marks)
 Stock manager provide access to the Stock ArrayList
