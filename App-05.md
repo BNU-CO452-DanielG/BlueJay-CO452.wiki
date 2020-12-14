@@ -82,3 +82,4 @@ The student must complete the following black box tests. The actual product and 
 
 ## Evaluation (10 Marks)
 Stock manager provide access to the Stock ArrayList
+![image](https://user-images.githubusercontent.com/61013618/102107129-48bf2600-3e29-11eb-99ae-c22d70386e96.png)
