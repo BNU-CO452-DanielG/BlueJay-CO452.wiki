@@ -81,5 +81,14 @@ The student must complete the following black box tests. The actual product and 
 |  18 | Low stock  |  Check | List of items to refill  | List displayed.  | All working correctly.  |
 
 ## Evaluation (10 Marks)
+After finishing this project, I believe that the application I made meets the requirements. I'd like to have more time to be able to implement more features such as a basket or making the user interface cleaner. I made quite a lot of small mistakes to begin with error checking which held me up during the process, next time I'd like to focus more on the application than fixing the backend. Otherwise I believe I did a good job with the application, and can be used effectively. 
+
+**Amazon features:**
+1. Sets limits of the ID's to ensure consistantancy.
+2. Allows the user to search for items in a list quickly.
+3. Check if any of the stock is low, and if so restock.
+4. Adding products to the list is simple.
+5. Able to print the entire list of products to check the stock.
+
 Stock manager provide access to the Stock ArrayList
 ![image](https://user-images.githubusercontent.com/61013618/102107129-48bf2600-3e29-11eb-99ae-c22d70386e96.png)
