@@ -35,9 +35,9 @@ Out game will consist of 12 rooms based on the classic Calossal Cave Adventure a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | South from caveEnterance | "go south" from caveEnterance| "You need a SWORD"| As expected |Works |    
+| 02 | West from caveEnterance| "Go West" from caveEnterance| Gone west to miningSite | As expected |Works |    
+| 03 | Wrong Direction | "go west" from miningSite | Go where? message | As expected  | Works|    
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
@@ -52,7 +52,12 @@ These walkthroughs should include*
    
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. Functions can be too long
+2. No planning beforehand
+3. Validating the user input
+4. Naming can be improved
+5. Actively commenting instead of prolonging
+
 ## Application Evaluation (10 Marks for 5 improvements)
 The five ways I'd improve this game are:
 1. Add more rooms to make the game larger
