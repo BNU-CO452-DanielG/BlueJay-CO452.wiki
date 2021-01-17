@@ -3,14 +3,8 @@
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
-   
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
+This game you begin in a cave after falling down a well. You are surronded by darkness and need to gain courage. Once they have gained the courage they can navigate through the map finding items, and telling you what items are required for what. You need to go around the rooms and gaining items to be able to move to the end... However every turn you take you lose score and energy! Try to take the least turns to get around the room and to the treasure! 
+If your energy hits 0 then you lose instantly, so be weary..
 
 ## User Requirements
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
@@ -33,8 +27,8 @@ Out game will consist of 12 rooms based on the classic Calossal Cave Adventure a
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![image](https://user-images.githubusercontent.com/61013618/104858325-22a01080-5916-11eb-98a9-e8af7678c987.png)
+
 ### UML Class Diagram (20 marks for 10 classes)
 ![image](https://user-images.githubusercontent.com/61013618/104857901-7f4dfc00-5913-11eb-8a2f-3fddb2c38d63.png)
 ## Black Box Testing (40 marks for 20 Black Box Tests)
