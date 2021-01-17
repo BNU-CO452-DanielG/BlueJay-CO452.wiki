@@ -54,4 +54,9 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+The five ways I'd improve this game are:
+1. Add more rooms to make the game larger
+2. Add more items to improve difficulty
+3. More of a fantasy depth
+4. Potential battles
+5. Questions and player interactablility
