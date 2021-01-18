@@ -38,6 +38,8 @@ Out game will consist of 12 rooms based on the classic Calossal Cave Adventure a
 | 01 | South from caveEnterance | "go south" from caveEnterance| "You need a SWORD"| As expected |Works |    
 | 02 | West from caveEnterance| "Go West" from caveEnterance| Gone west to miningSite | As expected |Works |    
 | 03 | Wrong Direction | "go west" from miningSite | Go where? message | As expected  | Works|    
+| 04 | Run out of stamina | none, occurs | "You lost" get quit| As expected  | Works|    
+
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
