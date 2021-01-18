@@ -37,8 +37,16 @@ Out game will consist of 12 rooms based on the classic Calossal Cave Adventure a
 |:---:|-----|------|------|------|------|    
 | 01 | South from caveEnterance | "go south" from caveEnterance| "You need a SWORD"| As expected |Works |    
 | 02 | West from caveEnterance| "Go West" from caveEnterance| Gone west to miningSite | As expected |Works |    
-| 03 | Wrong Direction | "go west" from miningSite | Go where? message | As expected  | Works|    
-| 04 | Run out of stamina | none, occurs | "You lost" get quit| As expected  | Works|    
+| 03 | Wrong Direction | "go west" from miningSite | Go where? message | As expected  | Works|  
+| 04 | East from noteRoom, no lighter| No item| You need a LIGHTER| As expected |Works|  
+| 05 | Pick up SWORD| get | Picks up sword| As expected |Works|  
+| 06 | Pick up TORCH| get | Picks up TORCH| As expected |Works| 
+| 07 | Pick up EXPLOSIVES| get | Picks up EXPLOSIVES| As expected |Works| 
+| 08 | Gets treasure| none, get to the end | Prints out you win with quit| As expected |Works| 
+| 09 | Run out of stamina | none, occurs | "You lost" get quit| As expected  | Works|    
+| 010 | Run out of points| none, occurs | nothing, at 0| Goes to negatives |Going to fix now|  
+| 011 | Run out of points| none, occurs | nothing, at 0| As expected |Added if's to avoid going under 0.|  
+
 
 
 ## Game Walkthroughs (Testing 40% of total)
